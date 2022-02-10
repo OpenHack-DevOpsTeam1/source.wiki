@@ -39,4 +39,8 @@ For a different enhancement, explain a design, the specific tools that you would
   - security alerts
   - code scanning
 
-- CodeQL-analysis.yml - in workflow when pull request or push to main. Also need scheduling incase old code not touched in years are vulnerable.
+- CodeQL-analysis.yml 
+   - Scan code to find after build for vulnerability.   
+   - In workflow when pull request or push to main. 
+   - Also need scheduling incase old code not touched in years are vulnerable.
+
