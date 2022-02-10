@@ -1,6 +1,8 @@
 ## Things that tripped us up:
 - Specifying the image in the deployment script only requires the container registry name and the tag. (Not the Container Registry Reference)
 - The APIs deployed did not have default redirects to documentation.  The default GET was returning a 404 even though the app service was deployed correctly.
+- Ensuring that the Managed Identity of the Container Slot is used to perform the Image Pull
+-- Ensure that the Managed Identity of the Container Slot has access to pull the Image (from the Container Registry IAM)
 
 
 ## Demonstrate that a code change in an API is deployed initially to a staging environment and automatically to production with “zero downtime.”
