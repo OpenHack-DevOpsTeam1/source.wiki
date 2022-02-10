@@ -23,4 +23,24 @@ The percentage of DTU utilized on the mydrivingDB database
 Show to your coach that an incident is automatically created when an alert is raised.
 
 
+https://docs.microsoft.com/en-us/azure/azure-monitor/overview
+https://docs.microsoft.com/en-us/azure/azure-monitor/logs/log-analytics-tutorial
+https://docs.microsoft.com/en-us/azure/azure-monitor/essentials/monitor-azure-resource
+https://docs.microsoft.com/en-us/azure/azure-monitor/app/azure-web-apps
+https://docs.microsoft.com/en-us/azure/azure-monitor/insights/azure-sql
+https://docs.microsoft.com/en-us/Azure/app-service/web-sites-monitor
+https://docs.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostic-settings?tabs=CMD
+https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-log
+https://docs.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-overview
+https://docs.microsoft.com/en-us/azure/logic-apps/logic-apps-overview
+https://docs.microsoft.com/en-us/connectors/visualstudioteamservices/
+https://docs.microsoft.com/en-us/azure/data-explorer/kusto/query/
+https://docs.microsoft.com/en-us/azure/data-explorer/kusto/query/re2
+https://regexr.com/
+
+
+
+
+
+
 
