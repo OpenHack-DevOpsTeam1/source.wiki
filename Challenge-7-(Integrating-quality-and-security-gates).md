@@ -8,13 +8,13 @@ At the completion of Challenge 5, you implemented workflow(s) to perform unit te
 
 Depending upon business need, it is common to perform one or more of the following in your deployment workflows:
 
-Dependency Scanning - Open source components are used in the majority of modern applications. This greatly accelerates development but can also introduce vulnerability or license issues. Dependency scanning can check for issues as part of your code commit or during CI/CD workflows.
-Code Coverage - Unit Tests can provide a safety net and indicator of code quality. However, unit tests require ongoing maintenance and can provide a false sense of security. Code Coverage helps you understand how much of your code is being tested and monitor whether testing declines as code changes.
+* Dependency Scanning - Open source components are used in the majority of modern applications. This greatly accelerates development but can also introduce vulnerability or license issues. Dependency scanning can check for issues as part of your code commit or during CI/CD workflows.
+* Code Coverage - Unit Tests can provide a safety net and indicator of code quality. However, unit tests require ongoing maintenance and can provide a false sense of security. Code Coverage helps you understand how much of your code is being tested and monitor whether testing declines as code changes.
 Static Code Analysis - Computers are useful in identifying patterns, including patterns in code that may be vulnerable, difficult to maintain, perform poorly or are otherwise buggy. Static Code Analysis can identify “code smells” and improve the value of your code reviews.
-Variant Analysis - Like Static Code Analysis, Variant Analysis can identify “code smells” and improve the value of your code reviews. However, Variant Analysis can also reduce false positives and otherwise provide more meaningful insights to your code. Variant Analysis has proven extremely useful in security analysis scenarios.
-Integration Testing - After deployment to a pre-production environment, automated tests can run against an integrated system, verifying not only “units” of code but also the completely integrated system.
-Load Testing - Code changes can cause unexpected performance issues. Load and Performance testing enables you to measure the scaling or performance impact of code changes.
-Manual Approvals - Although manual intervention is against some of the core tenants of automation, it is still required in some scenarios. In this case, moving from a pre-production environment to production requires the approval of a specific individual or team.
+* Variant Analysis - Like Static Code Analysis, Variant Analysis can identify “code smells” and improve the value of your code reviews. However, Variant Analysis can also reduce false positives and otherwise provide more meaningful insights to your code. Variant Analysis has proven extremely useful in security analysis scenarios.
+* Integration Testing - After deployment to a pre-production environment, automated tests can run against an integrated system, verifying not only “units” of code but also the completely integrated system.
+* Load Testing - Code changes can cause unexpected performance issues. Load and Performance testing enables you to measure the scaling or performance impact of code changes.
+* Manual Approvals - Although manual intervention is against some of the core tenants of automation, it is still required in some scenarios. In this case, moving from a pre-production environment to production requires the approval of a specific individual or team.
 Challenge
 In this challenge you will plan and improve your workflow to support one or more quality or security gates. You must complete implementation of one of these enhancements and should be able to share the design of a second enhancement.
 
@@ -36,3 +36,4 @@ For a different enhancement, explain a design, the specific tools that you would
   - vulnerable dependencies
   - security alerts
   - code scanning
+  - CodeQL-analysis.yml in workflow when pull request or push to main. Also need scheduling incase old code not touched in years are vulnerable.
