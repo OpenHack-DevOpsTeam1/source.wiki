@@ -18,8 +18,7 @@ Static Code Analysis - Computers are useful in identifying patterns, including p
 Challenge
 In this challenge you will plan and improve your workflow to support one or more quality or security gates. You must complete implementation of one of these enhancements and should be able to share the design of a second enhancement.
 
-
-
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 * Dependency Scanning is frequently performed as part of your commit workflow or during PR or CI builds. If you’re using GitHub, implement security alerts and automated security updates. For other repositories, integrate Whitesource Bolt or another vulnerability into your PR or CI workflow.
 * Code Coverage is generally performed during unit testing to measure how much of your code is actually tested. Integrate code coverage reporting into your PR or CI workflow. You may also implement a gate such that the workflow fails if the amount of code coverage falls as code is changed.
