@@ -1,0 +1,4 @@
+- Dependabots
+  - vulnerable dependencies
+  - security alerts
+  - code scanning
