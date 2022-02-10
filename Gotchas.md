@@ -21,22 +21,22 @@ Answer
 ## Stumbling Block
 Ensured that for this effort we used the Azure Container Registry rather than the Github packages that we had found and started to use.
 
-## Setting up the Identity for GitHub to use when interacting with Azure.
+- Setting up the Identity for GitHub to use when interacting with Azure.
 We set up service principal / app registration.  Made the service principal a contributor to the resource group.
 
-## We had to change the deployment center configuration so that it would use the resource's managed identity to perform the pull.
-## (We setup one of the resources managed identities to have access to pull images from the registry.  _We did not have to do it for the other 3_)
+- We had to change the deployment center configuration so that it would use the resource's managed identity to perform the pull.
+- (We setup one of the resources managed identities to have access to pull images from the registry.  _We did not have to do it for the other 3_)
 
-## When specifying the branch within the yml file we were using **$default-branch** which never worked for us.  We hardcoded to **main**
+- When specifying the branch within the yml file we were using **$default-branch** which never worked for us.  We hardcoded to **main**
 
-## We had to modify the health check code to not loop infinitely and exit with 1 (to break the deployment and stop) exit with 0 on 200's to successfully stop
+- We had to modify the health check code to not loop infinitely and exit with 1 (to break the deployment and stop) exit with 0 on 200's to successfully stop
 
 ## When we were checking the APIs health check we assumed that the root GET would return something.  It did not.
 
-## We used the wrong urls for health checks.
+- We used the wrong urls for health checks.
 
-# Green Blue Deployments
+- Green Blue Deployments
 
-## We didn't add the resource group name on the swap command.
+- We didn't add the resource group name on the swap command.
 
-## We did not add the staging slot name to all of the swap commands.
+- We did not add the staging slot name to all of the swap commands.
